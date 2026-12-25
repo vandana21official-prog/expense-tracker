@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5f9;
+  color: #25243a;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+header {
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 30px;
+}
+
+header p {
+  color: #180c0c;
+  margin-top: 8px;
+}
+
+.summary {
+  background: #6558d3;
+  color: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+}
+
+.summary h1 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.summary p {
+  opacity: 0.8;
+}
+
+.main-content {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 22px;
+}
+
+.form-card,
+.list-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+h2 {
+  margin-bottom: 20px;
+  color:#240557;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #6558d3;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 7px;
+  background: #6558d3;
+  color: white;
+  cursor: pointer;
+  margin-top: 18px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.filter-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filter-section select {
+  max-width: 160px;
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.expense-item h3 {
+  font-size: 16px;
+}
+
+.expense-item p {
+  color: #1f0c0c;
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+.expense-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.expense-action strong {
+  color: #6558d3;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  padding: 7px 12px;
+  margin-top: 8px;
+}
+
+.empty {
+  color: #9e9999;
+  text-align: center;
+  padding: 25px 0;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  .main-content {
+    grid-template-columns: 1fr;
+  }
+
+  .expense-item {
+    align-items: flex-start;
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
+}
